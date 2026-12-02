@@ -7,9 +7,10 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EFFECTIVE = "2026-12-02"
+EFFECTIVE = "2026-12-02"  # bump when the text changes after release
 CONTACT = "{{CONTACT_EMAIL}}"  # owner fills this in before release (docs/TASKS.md in app-studio)
 GOOGLE_ADS_POLICY = "https://policies.google.com/technologies/partner-sites"
+FIREBASE_PRIVACY = "https://firebase.google.com/support/privacy"
 
 APPS = [
     {
@@ -93,6 +94,12 @@ only with your consent: in the EEA and the UK through Google's consent form, els
 the app's own prompt. You can change your choice at any time in the app's Settings, and reset or
 delete your advertising ID in your device settings. See how Google uses data:
 <a href="{GOOGLE_ADS_POLICY}">{GOOGLE_ADS_POLICY}</a>.</p>
+<h2>Remote settings</h2>
+<p>The app may download a few settings, such as which ad placements are shown, from Google
+Firebase Remote Config. To deliver them, Firebase receives an installation identifier and basic
+device information (app version, operating system, country and language). No personal data is
+sent and nothing you do in the app is included. See
+<a href="{FIREBASE_PRIVACY}">{FIREBASE_PRIVACY}</a>.</p>
 <h2>Purchases</h2>
 <p>"Remove ads" is a one-time purchase handled by Google Play or the App Store. We receive only
 whether the purchase is valid, never your payment details.</p>
@@ -132,6 +139,12 @@ cáo, để phân phối, đo lường quảng cáo và chống gian lận. Qu�
 ứng dụng. Bạn có thể đổi lựa chọn bất cứ lúc nào trong phần Cài đặt của ứng dụng, và đặt lại hoặc
 xóa mã quảng cáo trong cài đặt thiết bị. Cách Google sử dụng dữ liệu:
 <a href="{GOOGLE_ADS_POLICY}">{GOOGLE_ADS_POLICY}</a>.</p>
+<h2>Cấu hình từ xa</h2>
+<p>Ứng dụng có thể tải một vài thiết lập, ví dụ vị trí nào hiển thị quảng cáo, từ Google Firebase
+Remote Config. Để gửi các thiết lập này, Firebase nhận một mã cài đặt và thông tin cơ bản của
+thiết bị (phiên bản ứng dụng, hệ điều hành, quốc gia và ngôn ngữ). Không có dữ liệu cá nhân nào
+được gửi và không bao gồm những gì bạn làm trong ứng dụng. Xem
+<a href="{FIREBASE_PRIVACY}">{FIREBASE_PRIVACY}</a>.</p>
 <h2>Mua hàng</h2>
 <p>"Bỏ quảng cáo" là giao dịch mua một lần do Google Play hoặc App Store xử lý. Chúng tôi chỉ nhận
 được thông tin giao dịch có hợp lệ hay không, không bao giờ nhận thông tin thanh toán của bạn.</p>
