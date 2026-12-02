@@ -37,6 +37,22 @@ APPS = [
         "stored_vi": "cài đặt máy đếm nhịp, bộ chỉnh dây và các buổi luyện tập",
         "microphone": True,
     },
+    {
+        "slug": "lunar-calendar",
+        "name": "Lunar Calendar",
+        "name_vi": "Lịch Âm",
+        "stored": "your events, reminder choices and settings (reminders are scheduled on the device)",
+        "stored_vi": "các sự kiện bạn tạo, lựa chọn nhắc nhở và phần cài đặt (lời nhắc được hẹn ngay trên máy)",
+        "microphone": False,
+    },
+    {
+        "slug": "speaker-cleaner",
+        "name": "Speaker Cleaner",
+        "name_vi": "Đẩy Nước Loa",
+        "stored": "the last tone settings, the time of the last clean, and settings",
+        "stored_vi": "cài đặt âm gần nhất, thời điểm làm sạch gần nhất và phần cài đặt",
+        "microphone": False,
+    },
 ]
 
 STYLE = """
