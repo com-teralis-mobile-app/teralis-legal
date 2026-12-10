@@ -53,6 +53,14 @@ APPS = [
         "stored_vi": "cài đặt âm gần nhất, thời điểm làm sạch gần nhất và phần cài đặt",
         "microphone": False,
     },
+    {
+        "slug": "driving-theory",
+        "name": "Driving Theory",
+        "name_vi": "Ôn Thi GPLX",
+        "stored": "your licence class, test date, answers, bookmarks, exam history and settings",
+        "stored_vi": "hạng bằng, ngày thi, câu trả lời, câu đã đánh dấu, lịch sử thi thử và phần cài đặt",
+        "microphone": False,
+    },
 ]
 
 STYLE = """
