@@ -69,6 +69,14 @@ APPS = [
         "stored_vi": "thông tin sinh của những người bạn lưu (tên, giới tính, ngày giờ sinh), số chỗ lưu thêm, lựa chọn nhắc hằng ngày và phần cài đặt (lời nhắc được hẹn ngay trên máy)",
         "microphone": False,
     },
+    {
+        "slug": "tarot-daily",
+        "name": "Daily Tarot",
+        "name_vi": "Tarot Mỗi Ngày",
+        "stored": "your card of the day history, saved readings with your questions and notes, extra journal slots, the daily reminder choice and settings (the reminder is scheduled on the device)",
+        "stored_vi": "lịch sử lá bài hằng ngày, các lần rút bài bạn lưu kèm câu hỏi và ghi chú, số chỗ lưu thêm, lựa chọn nhắc hằng ngày và phần cài đặt (lời nhắc được hẹn ngay trên máy)",
+        "microphone": False,
+    },
 ]
 
 STYLE = """
