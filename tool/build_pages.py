@@ -61,6 +61,14 @@ APPS = [
         "stored_vi": "hạng bằng, ngày thi, câu trả lời, câu đã đánh dấu, lịch sử thi thử và phần cài đặt",
         "microphone": False,
     },
+    {
+        "slug": "birth-chart",
+        "name": "Birth Chart",
+        "name_vi": "Lá Số Tử Vi",
+        "stored": "the birth data of the people you save (name, sex, birth date and time) and settings",
+        "stored_vi": "thông tin sinh của những người bạn lưu (tên, giới tính, ngày giờ sinh) và phần cài đặt",
+        "microphone": False,
+    },
 ]
 
 STYLE = """
