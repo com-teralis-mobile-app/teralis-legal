@@ -65,8 +65,8 @@ APPS = [
         "slug": "birth-chart",
         "name": "Birth Chart",
         "name_vi": "Lá Số Tử Vi",
-        "stored": "the birth data of the people you save (name, sex, birth date and time) and settings",
-        "stored_vi": "thông tin sinh của những người bạn lưu (tên, giới tính, ngày giờ sinh) và phần cài đặt",
+        "stored": "the birth data of the people you save (name, sex, birth date and time), extra profile slots, the daily reminder choice and settings (the reminder is scheduled on the device)",
+        "stored_vi": "thông tin sinh của những người bạn lưu (tên, giới tính, ngày giờ sinh), số chỗ lưu thêm, lựa chọn nhắc hằng ngày và phần cài đặt (lời nhắc được hẹn ngay trên máy)",
         "microphone": False,
     },
 ]
